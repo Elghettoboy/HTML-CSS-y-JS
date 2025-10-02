@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    color: #4d443f;
+    background-color: #d19588;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+}
+
+main{
+    background-color: #b39f98;
+    height: 65vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+footer{
+    background-color: #8db594;
+    height: 30vh;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.experiencia, .escuela, .botones{
+    background-color: orange;
+    display: flex;
+    margin: auto 10px;
+    height: 280px;
+    flex-direction: column;
+}
+
+.hobbies, .contacto{
+    background-color: orange;
+    display: flex;
+    margin: auto 10px;
+}
+
+button{
+    background-color: blue;
+    color: white;
+}
+

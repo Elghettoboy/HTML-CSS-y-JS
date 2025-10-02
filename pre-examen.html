@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title> Pre-Exámen</title>
+		<link rel="stylesheet" href="main.css">
+	</head>
+
+	<body>
+		<header>
+			<section>
+				<div>
+					<h1> Computer Systems Engineering</h1>
+				</div>
+
+				<div>	
+					<h2>Alessandro Sanchez Pinto </h2>
+				</div>
+
+				<div>
+					<h2>Speciality: CiberSecurity and Back-End </h2>
+				</div>
+			</section>
+		</header>
+
+		<main>
+			<section class="experiencia">
+				<div>	
+					<h1>Experience work</h1>
+				</div>
+				<div>
+					<p>Blueprint: Nike-App with DataBase</p>
+					<p> Blueprint:  Flask with python </p>
+					<p> Web page about Kendrick Lamar</p>
+				</div>
+			</section>
+
+			<section class="escuela">
+				<div>
+					<h1>School Training</h1>
+				</div>
+				<div>
+					<p> High School N° 177 "Coyolxauhqui" || Certificate: Yes </p>
+					<p> Preparatory School N° 4 "Vidal Castañeda y Nájera" || Certificate: Yes</p>
+					<p>Technological Institute of Mexico "Campus Iztapalapa" || Certificate: Currently Studying</p>
+				</div>
+			</section>
+
+			<section class="botones">
+				<div>
+					<h1>Apps</h1>
+				</div>
+				<div>
+					<button id="suma"> Addition </button>
+					<button id="resta"> Subtraction</button>
+					<button	id="multiplicacion"> Multiplication</button>
+					<script>
+						document.getElementById("suma").onclick=function(){
+							let a = parseInt(prompt("Enter a number: "))
+							let b = parseInt(prompt("Enter the second number: "))
+							confirm("The numbers you entered are: " + a + " and " + b)
+							let c = a+b
+							alert("The sum of the numbers is: " + c) 
+						}
+						document.getElementById("resta").onclick=function(){
+							let d = parseInt(prompt("Enter a number: "))
+							let e = parseInt(prompt("Enter the second number: "))
+							confirm("The numbers you entered are: " + d + " and " + e)
+							let f = d-e
+							alert("The subtraction of the numbers is: " + f) 
+						}
+						document.getElementById("multiplicacion").onclick=function(){
+							let g = parseInt(prompt("Enter a number: "))
+							let h = parseInt(prompt("Enter the second number: "))
+							confirm("The numbers you entered are: " + g + " y " + h)
+							let i = g*h
+							alert("The multiplication of numbers is:  " + i) 
+						}
+					</script>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<section class="hobbies">
+				<div>
+					<h1>Hobbies</h1>
+					<ol>
+						<li>Play Videogames</li>
+						<li>Read</li>
+						<li>Listen to  music</li>
+						<li>Watch anime</li>
+					</ol>
+				</div>
+			</section>
+
+			<section class="contacto">
+				<div>
+					<h1>Contacto</h1>
+				</div>
+				<div>
+					<p>Github: <a href="https://github.com/Elghettoboy"> Elghettoboy</a></p>
+					<p>Email: alessandrosanchez301214@gmail.com</p>
+				</div>
+			</section>
+		</footer>
+	</body>
+</html>
